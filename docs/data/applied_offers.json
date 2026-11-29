@@ -9385,9 +9385,35 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-28T09:14:53.376868+00:00"
+    },
+    "b0b5cd3d973ec133": {
+      "title": "Stage PFE - D2T2",
+      "company": "INTELCIA",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-d2t2-at-intelcia-4495317371",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement.it@intelcia.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-d2t2-at-intelcia-4495317371",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 90,
+      "matched_skills": [
+        "IA",
+        "AI",
+        "Python",
+        "Full Stack",
+        "DevOps"
+      ],
+      "first_seen": "2026-11-29T03:17:49.127181+00:00",
+      "applied": true,
+      "applied_at": "2026-11-29T03:17:49.127181+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-29T03:17:49.127181+00:00"
     }
   },
-  "last_updated": "2026-11-28T09:14:53.376868+00:00",
-  "total_applied": 167,
+  "last_updated": "2026-11-29T03:17:49.127181+00:00",
+  "total_applied": 168,
   "total_simulated": 4
 }
