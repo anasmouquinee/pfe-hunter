@@ -9438,9 +9438,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-30T00:30:21.640100+00:00"
+    },
+    "66da52962728c888": {
+      "title": "Stage PFE – Business Analyst – Data Analytics & IA",
+      "company": "Société Générale",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-%E2%80%93-business-analyst-%E2%80%93-data-analytics-ia-at-societe-generale-4494668633",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@socgen.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-%E2%80%93-business-analyst-%E2%80%93-data-analytics-ia-at-societe-generale-4494668633",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "IA"
+      ],
+      "first_seen": "2026-11-30T12:19:00.772628+00:00",
+      "applied": true,
+      "applied_at": "2026-11-30T12:19:00.772628+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T12:19:00.772628+00:00"
     }
   },
-  "last_updated": "2026-11-30T00:30:21.640100+00:00",
-  "total_applied": 169,
+  "last_updated": "2026-11-30T12:19:00.772628+00:00",
+  "total_applied": 170,
   "total_simulated": 4
 }
