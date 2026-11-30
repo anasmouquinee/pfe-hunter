@@ -9460,9 +9460,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-30T12:19:00.772628+00:00"
+    },
+    "79b6f0a6cdb47bc9": {
+      "title": "Offre de Stage Pré Embauche – Service Client",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10500594/Offre-de-Stage-Pré-Embauche-–-Service-Client.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-11-30T15:15:45.111014+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T15:15:45.111014+00:00"
     }
   },
-  "last_updated": "2026-11-30T12:19:00.772628+00:00",
+  "last_updated": "2026-11-30T15:15:45.111014+00:00",
   "total_applied": 170,
   "total_simulated": 4
 }
