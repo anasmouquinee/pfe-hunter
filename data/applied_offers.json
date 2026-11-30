@@ -9510,9 +9510,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-30T18:17:32.823263+00:00"
+    },
+    "c43ef9984540ef12": {
+      "title": "Trouver un stage d’été au Maroc : quand chercher, où postuler et comment se démarquer",
+      "company": "Entreprise Maroc",
+      "url": "https://joblia.ma/actualites/trouver-stage-ete",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 60,
+      "matched_skills": [],
+      "first_seen": "2026-11-30T21:13:59.017851+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T21:13:59.017851+00:00"
     }
   },
-  "last_updated": "2026-11-30T18:17:32.823263+00:00",
+  "last_updated": "2026-11-30T21:13:59.017851+00:00",
   "total_applied": 171,
   "total_simulated": 4
 }
