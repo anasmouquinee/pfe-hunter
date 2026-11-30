@@ -9411,9 +9411,36 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-29T03:17:49.127181+00:00"
+    },
+    "6707e283566465a3": {
+      "title": "Stage PFE en Développement & Applicatif (F/H)",
+      "company": "CGI",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-en-d%C3%A9veloppement-applicatif-f-h-at-cgi-4492467319",
+      "source": "linkedin_guest",
+      "contact_email": "carrieres.maroc@cgi.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-en-d%C3%A9veloppement-applicatif-f-h-at-cgi-4492467319",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 90,
+      "matched_skills": [
+        "IA",
+        "SQL",
+        "Java",
+        "Angular",
+        "DevOps",
+        "Cloud"
+      ],
+      "first_seen": "2026-11-30T00:30:21.640100+00:00",
+      "applied": true,
+      "applied_at": "2026-11-30T00:30:21.640100+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T00:30:21.640100+00:00"
     }
   },
-  "last_updated": "2026-11-29T03:17:49.127181+00:00",
-  "total_applied": 168,
+  "last_updated": "2026-11-30T00:30:21.640100+00:00",
+  "total_applied": 169,
   "total_simulated": 4
 }
