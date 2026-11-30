@@ -9480,9 +9480,39 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-30T15:15:45.111014+00:00"
+    },
+    "36cd1c2e739e7f2a": {
+      "title": "Stage PFE – Infrastructure IT, Cloud & Transformation Digitale (H/F)",
+      "company": "CGI",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-%E2%80%93-infrastructure-it-cloud-transformation-digitale-h-f-at-cgi-4495826779",
+      "source": "linkedin_guest",
+      "contact_email": "carrieres.maroc@cgi.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-%E2%80%93-infrastructure-it-cloud-transformation-digitale-h-f-at-cgi-4495826779",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 90,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA",
+        "Python",
+        "Docker",
+        "SQL",
+        "DevOps",
+        "Cloud",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "first_seen": "2026-11-30T18:17:32.823263+00:00",
+      "applied": true,
+      "applied_at": "2026-11-30T18:17:32.823263+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-11-30T18:17:32.823263+00:00"
     }
   },
-  "last_updated": "2026-11-30T15:15:45.111014+00:00",
-  "total_applied": 170,
+  "last_updated": "2026-11-30T18:17:32.823263+00:00",
+  "total_applied": 171,
   "total_simulated": 4
 }
