@@ -9783,9 +9783,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-01T18:21:16.577263+00:00"
+    },
+    "4763d8e9ac476091": {
+      "title": "Rédiger son rapport de stage PFE : le plan, les erreurs qui coûtent des points et les astuces des jurys",
+      "company": "Entreprise Maroc",
+      "url": "https://joblia.ma/actualites/rediger-rapport-de-stage-pfe",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "IA"
+      ],
+      "first_seen": "2026-12-01T21:16:56.993825+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-01T21:16:56.993825+00:00"
     }
   },
-  "last_updated": "2026-12-01T18:21:16.577263+00:00",
+  "last_updated": "2026-12-01T21:16:56.993825+00:00",
   "total_applied": 174,
   "total_simulated": 4
 }
