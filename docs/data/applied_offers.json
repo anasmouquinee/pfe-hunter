@@ -9530,9 +9530,79 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-30T21:13:59.017851+00:00"
+    },
+    "2c68d9ac1c1694bf": {
+      "title": "Hertz Maroc renforce ses équipes avec des stagiaires PFE Bac+4 et Bac+5 dans 8 domaines",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/stage/hertz-maroc-renforce-ses-equipes-avec-des-stagiaires-pfe-bac4-et-bac5-dans-8-domaines",
+      "source": "dreamjob",
+      "contact_email": "recrutement.hertz-maroc@gbh.fr",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 84,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA",
+        "Data Science"
+      ],
+      "first_seen": "2026-12-01T00:46:39.648884+00:00",
+      "applied": true,
+      "applied_at": "2026-12-01T00:46:39.648884+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-01T00:46:39.648884+00:00"
+    },
+    "9880b0a7c011b911": {
+      "title": "AFD.Tech, filiale d’Accenture, recrute un consultant junior EPM Bac+5 en stage PFE à Rabat",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/stage/afd-tech-filiale-daccenture-recrute-un-consultant-junior-epm-bac5-en-stage-pfe-a-rabat",
+      "source": "dreamjob",
+      "contact_email": "meryem.el.atba@accenture.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 68,
+      "matched_skills": [
+        "SQL"
+      ],
+      "first_seen": "2026-12-01T00:46:44.621626+00:00",
+      "applied": true,
+      "applied_at": "2026-12-01T00:46:44.621626+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-01T00:46:44.621626+00:00"
+    },
+    "1e1beda9ba802a34": {
+      "title": "2 offres de stage PFE en data chez Circet Morocco à Casablanca",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/stage/2-offres-de-stage-pfe-en-data-chez-circet-morocco-a-casablanca",
+      "source": "dreamjob",
+      "contact_email": "contact_circet_maroc@circet.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 74,
+      "matched_skills": [
+        "Data Science",
+        "Python",
+        "SQL"
+      ],
+      "first_seen": "2026-12-01T00:46:50.556411+00:00",
+      "applied": true,
+      "applied_at": "2026-12-01T00:46:50.556411+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-01T00:46:50.556411+00:00"
     }
   },
-  "last_updated": "2026-11-30T21:13:59.017851+00:00",
-  "total_applied": 171,
+  "last_updated": "2026-12-01T00:46:50.556411+00:00",
+  "total_applied": 174,
   "total_simulated": 4
 }
