@@ -9805,9 +9805,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-01T21:16:56.993825+00:00"
+    },
+    "0093d35fe8c12278": {
+      "title": "STAGE PFE - Modèles décisionnels basés sur l’IA",
+      "company": "Banque Centrale Populaire - BCP",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-mod%C3%A8les-d%C3%A9cisionnels-bas%C3%A9s-sur-l%E2%80%99ia-at-banque-centrale-populaire-bcp-4497613339",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@cpm.ma",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-mod%C3%A8les-d%C3%A9cisionnels-bas%C3%A9s-sur-l%E2%80%99ia-at-banque-centrale-populaire-bcp-4497613339",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "IA"
+      ],
+      "first_seen": "2026-12-02T09:17:59.412015+00:00",
+      "applied": true,
+      "applied_at": "2026-12-02T09:17:59.412015+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-02T09:17:59.412015+00:00"
     }
   },
-  "last_updated": "2026-12-01T21:16:56.993825+00:00",
-  "total_applied": 174,
+  "last_updated": "2026-12-02T09:17:59.412015+00:00",
+  "total_applied": 175,
   "total_simulated": 4
 }
