@@ -9827,9 +9827,54 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-02T09:17:59.412015+00:00"
+    },
+    "38c7804fdb2d9775": {
+      "title": "Centrale Danone recrute 25 stagiaires PFE en supply chain, qualité, finance, marketing et data",
+      "company": "Centrale Danone",
+      "url": "https://joblia.ma/offres-emploi/centrale-danone-recrute-25-stagiaires-pfe-en-supply-chain-qualite-finance-marketing-et-data",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 92,
+      "matched_skills": [
+        "IA",
+        "Data Science",
+        "Python",
+        "SQL"
+      ],
+      "first_seen": "2026-12-02T12:23:35.758491+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-02T12:23:35.758491+00:00"
+    },
+    "d8102e1587b53130": {
+      "title": "Stage pré embauche – service client",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10501802/Stage-pré-embauche-–-service-client.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-02T12:23:39.286236+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-02T12:23:39.286236+00:00"
     }
   },
-  "last_updated": "2026-12-02T09:17:59.412015+00:00",
+  "last_updated": "2026-12-02T12:23:39.286236+00:00",
   "total_applied": 175,
   "total_simulated": 4
 }
