@@ -9915,9 +9915,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-02T15:25:17.169635+00:00"
+    },
+    "85c0e4c6dca0450c": {
+      "title": "Stagiaire Reporting & Automatisation",
+      "company": "AKDITAL",
+      "url": "https://www.rekrute.com/offre-emploi-stagiaire-reporting-automatisation-recrutement-akdital-marrakech-189235.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-02T21:17:46.484792+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-02T21:17:46.484792+00:00"
     }
   },
-  "last_updated": "2026-12-02T15:25:17.169635+00:00",
+  "last_updated": "2026-12-02T21:17:46.484792+00:00",
   "total_applied": 177,
   "total_simulated": 4
 }
