@@ -9872,9 +9872,52 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-02T12:23:39.286236+00:00"
+    },
+    "79619cb27729016a": {
+      "title": "STAGE PFE - Modélisation du provisionnement IFRS 9",
+      "company": "Banque Centrale Populaire - BCP",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-mod%C3%A9lisation-du-provisionnement-ifrs-9-at-banque-centrale-populaire-bcp-4497620013",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@cpm.ma",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-mod%C3%A9lisation-du-provisionnement-ifrs-9-at-banque-centrale-populaire-bcp-4497620013",
+      "hr_name": "zineb benhima",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/zineb-benhima-32a1a061",
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "first_seen": "2026-12-02T15:25:13.525134+00:00",
+      "applied": true,
+      "applied_at": "2026-12-02T15:25:13.525134+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-02T15:25:13.525134+00:00"
+    },
+    "8c500f363ef90bdd": {
+      "title": "Stages PFE (Rabat/Casablanca)",
+      "company": "Orange Business",
+      "url": "https://www.rekrute.com/offre-emploi-stages-pfe-rabatcasablanca-recrutement-orange-business-rabat-189211.html",
+      "source": "rekrute",
+      "contact_email": "recrutement.maroc@sofrecom.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-02T15:25:17.169635+00:00",
+      "applied": true,
+      "applied_at": "2026-12-02T15:25:17.169635+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-02T15:25:17.169635+00:00"
     }
   },
-  "last_updated": "2026-12-02T12:23:39.286236+00:00",
-  "total_applied": 175,
+  "last_updated": "2026-12-02T15:25:17.169635+00:00",
+  "total_applied": 177,
   "total_simulated": 4
 }
