@@ -9935,9 +9935,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-02T21:17:46.484792+00:00"
+    },
+    "1e2596ef60414863": {
+      "title": "Junior Software Engineer",
+      "company": "Cover Edge",
+      "url": "https://ma.linkedin.com/jobs/view/junior-software-engineer-at-cover-edge-4498162787",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/junior-software-engineer-at-cover-edge-4498162787",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-03T15:17:21.848017+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-03T15:17:21.848017+00:00"
     }
   },
-  "last_updated": "2026-12-02T21:17:46.484792+00:00",
+  "last_updated": "2026-12-03T15:17:21.848017+00:00",
   "total_applied": 177,
   "total_simulated": 4
 }
