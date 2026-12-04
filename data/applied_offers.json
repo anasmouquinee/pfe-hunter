@@ -9955,9 +9955,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-03T15:17:21.848017+00:00"
+    },
+    "1eabeb5a640c80cc": {
+      "title": "Offre de stage – Agent d'accueil",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10502762/Offre-de-stage-–-Agent-daccueil.html",
+      "source": "marocannonces",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 55,
+      "matched_skills": [],
+      "first_seen": "2026-12-04T00:41:07.664308+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T00:41:07.664308+00:00"
     }
   },
-  "last_updated": "2026-12-03T15:17:21.848017+00:00",
+  "last_updated": "2026-12-04T00:41:07.664308+00:00",
   "total_applied": 177,
   "total_simulated": 4
 }
