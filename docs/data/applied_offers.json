@@ -10017,9 +10017,53 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-04T15:15:34.821994+00:00"
+    },
+    "cf9465c27031bcbd": {
+      "title": "Sécurisation et automatisation des infrastructures IT Windows/Linux, bases de données et solutions ITSM grâce à l’IA",
+      "company": "Inetum",
+      "url": "https://ma.linkedin.com/jobs/view/s%C3%A9curisation-et-automatisation-des-infrastructures-it-windows-linux-bases-de-donn%C3%A9es-et-solutions-itsm-gr%C3%A2ce-%C3%A0-l%E2%80%99ia-at-inetum-4496131219",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/s%C3%A9curisation-et-automatisation-des-infrastructures-it-windows-linux-bases-de-donn%C3%A9es-et-solutions-itsm-gr%C3%A2ce-%C3%A0-l%E2%80%99ia-at-inetum-4496131219",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "IA"
+      ],
+      "first_seen": "2026-12-04T21:14:54.932048+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T21:14:54.932048+00:00"
+    },
+    "e2c5daec4f79c9be": {
+      "title": "Software Engineer Java",
+      "company": "Société Générale",
+      "url": "https://ma.linkedin.com/jobs/view/software-engineer-java-at-societe-generale-4498552725",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@socgen.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/software-engineer-java-at-societe-generale-4498552725",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "Java"
+      ],
+      "first_seen": "2026-12-04T21:15:03.215746+00:00",
+      "applied": true,
+      "applied_at": "2026-12-04T21:15:03.215746+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-04T21:15:03.215746+00:00"
     }
   },
-  "last_updated": "2026-12-04T15:15:34.821994+00:00",
-  "total_applied": 178,
+  "last_updated": "2026-12-04T21:15:03.215746+00:00",
+  "total_applied": 179,
   "total_simulated": 4
 }
