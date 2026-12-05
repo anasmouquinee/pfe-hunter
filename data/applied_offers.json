@@ -10083,9 +10083,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-05T03:17:05.690402+00:00"
+    },
+    "8d40c6ea3cc9dae8": {
+      "title": "Software Engineer (Java / DevOps)",
+      "company": "Scalian",
+      "url": "https://ma.linkedin.com/jobs/view/software-engineer-java-devops-at-scalian-4498562156",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/software-engineer-java-devops-at-scalian-4498562156",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "Java",
+        "DevOps"
+      ],
+      "first_seen": "2026-12-05T06:20:02.506865+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-05T06:20:02.506865+00:00"
     }
   },
-  "last_updated": "2026-12-05T03:17:05.690402+00:00",
+  "last_updated": "2026-12-05T06:20:02.506865+00:00",
   "total_applied": 179,
   "total_simulated": 4
 }
