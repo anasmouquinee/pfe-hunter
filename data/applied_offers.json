@@ -10106,9 +10106,83 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-05T06:20:02.506865+00:00"
+    },
+    "dbe51ab3971c9f14": {
+      "title": "Consultant GenAI / AI (H/F)",
+      "company": "Devoteam",
+      "url": "https://ma.linkedin.com/jobs/view/consultant-genai-ai-h-f-at-devoteam-4498893470",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/consultant-genai-ai-h-f-at-devoteam-4498893470",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-05T15:17:49.752844+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-05T15:17:49.752844+00:00"
+    },
+    "d75f622193bd14cb": {
+      "title": "Stage PFE SI",
+      "company": "CIH BANK",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-si-at-cih-bank-4492138915",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@cihbank.ma",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-si-at-cih-bank-4492138915",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 82,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "Data Science",
+        "DevOps",
+        "Cloud"
+      ],
+      "first_seen": "2026-12-05T15:17:59.042409+00:00",
+      "applied": true,
+      "applied_at": "2026-12-05T15:17:59.042409+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-05T15:17:59.042409+00:00"
+    },
+    "878e01cc8d5c5e48": {
+      "title": "Centrale Danone recrute 12 profils, dont 9 stagiaires PFE, à Casablanca et El Jadida",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/emploi/centrale-danone-recrute-12-profils-dont-9-stagiaires-pfe-a-casablanca-et-el-jadida",
+      "source": "dreamjob",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 90,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA",
+        "LLM",
+        "RAG",
+        "Data Science",
+        "NLP"
+      ],
+      "first_seen": "2026-12-05T15:18:02.203132+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-05T15:18:02.203132+00:00"
     }
   },
-  "last_updated": "2026-12-05T06:20:02.506865+00:00",
-  "total_applied": 179,
+  "last_updated": "2026-12-05T15:18:02.203132+00:00",
+  "total_applied": 180,
   "total_simulated": 4
 }
