@@ -10061,9 +10061,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-04T21:15:03.215746+00:00"
+    },
+    "55b041d44bd8e474": {
+      "title": "Stage PFE – Agent de Caserne",
+      "company": "TRIGO",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-%E2%80%93-agent-de-caserne-at-trigo-4495466772",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-%E2%80%93-agent-de-caserne-at-trigo-4495466772",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "Intelligence Artificielle"
+      ],
+      "first_seen": "2026-12-05T03:17:05.690402+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-05T03:17:05.690402+00:00"
     }
   },
-  "last_updated": "2026-12-04T21:15:03.215746+00:00",
+  "last_updated": "2026-12-05T03:17:05.690402+00:00",
   "total_applied": 179,
   "total_simulated": 4
 }
