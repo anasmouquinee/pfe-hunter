@@ -10180,9 +10180,34 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-05T15:18:02.203132+00:00"
+    },
+    "82c79560e02a5441": {
+      "title": "Orange Business lance sa campagne de stages PFE 2026-2027 à Rabat et Casablanca",
+      "company": "Orange Business",
+      "url": "https://joblia.ma/offres-emploi/orange-business-lance-sa-campagne-de-stages-pfe-2026-2027-a-rabat-et-casablanca",
+      "source": "joblia",
+      "contact_email": "recrutement.maroc@sofrecom.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 92,
+      "matched_skills": [
+        "IA",
+        "Data Science",
+        "Python",
+        "SQL"
+      ],
+      "first_seen": "2026-12-06T21:13:17.658121+00:00",
+      "applied": true,
+      "applied_at": "2026-12-06T21:13:17.658121+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-06T21:13:17.658121+00:00"
     }
   },
-  "last_updated": "2026-12-05T15:18:02.203132+00:00",
-  "total_applied": 180,
+  "last_updated": "2026-12-06T21:13:17.658121+00:00",
+  "total_applied": 181,
   "total_simulated": 4
 }
