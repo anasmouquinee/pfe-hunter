@@ -10205,9 +10205,102 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-06T21:13:17.658121+00:00"
+    },
+    "abaf8548850be92a": {
+      "title": "Stagiaires en informatique et développement logiciel-PFE2027",
+      "company": "Akkodis Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-stagiaires-en-informatique-et-developpement-logiciel-pfe2027-recrutement-akkodis-maroc-casablanca-189335.html",
+      "source": "rekrute",
+      "contact_email": "recrutement.maroc@akkodis.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 90,
+      "matched_skills": [
+        "IA",
+        "Python",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "first_seen": "2026-12-07T12:19:08.125225+00:00",
+      "applied": true,
+      "applied_at": "2026-12-07T12:19:08.125225+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T12:19:08.125225+00:00"
+    },
+    "becc13125f9024bc": {
+      "title": "Full stack Developer & DevOps Engineer Intern",
+      "company": "Forterro",
+      "url": "https://ma.linkedin.com/jobs/view/full-stack-developer-devops-engineer-intern-at-forterro-4499244224",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/full-stack-developer-devops-engineer-intern-at-forterro-4499244224",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "Full Stack",
+        "DevOps"
+      ],
+      "first_seen": "2026-12-07T12:19:13.101487+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T12:19:13.101487+00:00"
+    },
+    "6b4487be83d448da": {
+      "title": "Devops & Process Engineer intern",
+      "company": "Forterro",
+      "url": "https://ma.linkedin.com/jobs/view/devops-process-engineer-intern-at-forterro-4499245185",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/devops-process-engineer-intern-at-forterro-4499245185",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "DevOps"
+      ],
+      "first_seen": "2026-12-07T12:19:16.896841+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T12:19:16.896841+00:00"
+    },
+    "8d3894906c0aa83e": {
+      "title": "DEVOPS ENGINEER",
+      "company": "RED TIC",
+      "url": "https://ma.linkedin.com/jobs/view/devops-engineer-at-red-tic-4499246532",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/devops-engineer-at-red-tic-4499246532",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "DevOps"
+      ],
+      "first_seen": "2026-12-07T12:19:20.114668+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T12:19:20.114668+00:00"
     }
   },
-  "last_updated": "2026-12-06T21:13:17.658121+00:00",
-  "total_applied": 181,
+  "last_updated": "2026-12-07T12:19:20.114668+00:00",
+  "total_applied": 182,
   "total_simulated": 4
 }
