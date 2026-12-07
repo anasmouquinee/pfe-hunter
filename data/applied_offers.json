@@ -10409,9 +10409,76 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-07T18:23:39.778573+00:00"
+    },
+    "ba87986ead7c9ffc": {
+      "title": "Full stack Developer & DevOps Engineer Intern",
+      "company": "Fortee",
+      "url": "https://ma.linkedin.com/jobs/view/full-stack-developer-devops-engineer-intern-at-fortee-4499414995",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/full-stack-developer-devops-engineer-intern-at-fortee-4499414995",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "Full Stack",
+        "DevOps"
+      ],
+      "first_seen": "2026-12-07T21:15:58.924604+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T21:15:58.924604+00:00"
+    },
+    "e30a8527475e5225": {
+      "title": "Devops & Process Engineer intern",
+      "company": "Fortee",
+      "url": "https://ma.linkedin.com/jobs/view/devops-process-engineer-intern-at-fortee-4499415879",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/devops-process-engineer-intern-at-fortee-4499415879",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "DevOps"
+      ],
+      "first_seen": "2026-12-07T21:16:02.099535+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T21:16:02.099535+00:00"
+    },
+    "f76dabbf2667c705": {
+      "title": "Internship - System Integration & AI Automation (M/F)",
+      "company": "IDEMIA Public Security",
+      "url": "https://ma.linkedin.com/jobs/view/internship-system-integration-ai-automation-m-f-at-idemia-public-security-4499276747",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/internship-system-integration-ai-automation-m-f-at-idemia-public-security-4499276747",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-07T21:16:05.323349+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T21:16:05.323349+00:00"
     }
   },
-  "last_updated": "2026-12-07T18:23:39.778573+00:00",
+  "last_updated": "2026-12-07T21:16:05.323349+00:00",
   "total_applied": 183,
   "total_simulated": 4
 }
