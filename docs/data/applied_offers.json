@@ -10298,9 +10298,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-07T12:19:20.114668+00:00"
+    },
+    "043b1c9c508173bd": {
+      "title": "Stage Go-to-Market Maroc – Startup française Foodtech",
+      "company": "OK!RESTOS",
+      "url": "https://ma.linkedin.com/jobs/view/stage-go-to-market-maroc-%E2%80%93-startup-fran%C3%A7aise-foodtech-at-ok%21restos-4499263744",
+      "source": "linkedin_guest",
+      "contact_email": "contact@okrestos.c",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-go-to-market-maroc-%E2%80%93-startup-fran%C3%A7aise-foodtech-at-ok%21restos-4499263744",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-07T15:16:15.980037+00:00",
+      "applied": true,
+      "applied_at": "2026-12-07T15:16:15.980037+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T15:16:15.980037+00:00"
     }
   },
-  "last_updated": "2026-12-07T12:19:20.114668+00:00",
-  "total_applied": 182,
+  "last_updated": "2026-12-07T15:16:15.980037+00:00",
+  "total_applied": 183,
   "total_simulated": 4
 }
