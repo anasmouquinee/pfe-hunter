@@ -10318,9 +10318,100 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-07T15:16:15.980037+00:00"
+    },
+    "a5a9b0a2a834a6de": {
+      "title": "Internship - Full Stack Developer (Angular / Spring Boot / Node.js) & Application Security (M/F)",
+      "company": "IDEMIA Public Security",
+      "url": "https://ma.linkedin.com/jobs/view/internship-full-stack-developer-angular-spring-boot-node-js-application-security-m-f-at-idemia-public-security-4499281830",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/internship-full-stack-developer-angular-spring-boot-node-js-application-security-m-f-at-idemia-public-security-4499281830",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 82,
+      "matched_skills": [
+        "Spring Boot",
+        "Angular",
+        "Node.js",
+        "Full Stack"
+      ],
+      "first_seen": "2026-12-07T18:23:29.023153+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T18:23:29.023153+00:00"
+    },
+    "a23250fba09d4689": {
+      "title": "Internship - Mobile Software Developer (M/F)",
+      "company": "IDEMIA Public Security",
+      "url": "https://ma.linkedin.com/jobs/view/internship-mobile-software-developer-m-f-at-idemia-public-security-4499278734",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/internship-mobile-software-developer-m-f-at-idemia-public-security-4499278734",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "CI/CD"
+      ],
+      "first_seen": "2026-12-07T18:23:32.801133+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T18:23:32.801133+00:00"
+    },
+    "df7b9cd69828f4f3": {
+      "title": "Internship - Mobile Software Development (M/F)",
+      "company": "IDEMIA Public Security",
+      "url": "https://ma.linkedin.com/jobs/view/internship-mobile-software-development-m-f-at-idemia-public-security-4499286537",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/internship-mobile-software-development-m-f-at-idemia-public-security-4499286537",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "Java"
+      ],
+      "first_seen": "2026-12-07T18:23:36.206539+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T18:23:36.206539+00:00"
+    },
+    "9e22f7e7abbf3036": {
+      "title": "Internship - Software Developer with Angular (M/F)",
+      "company": "IDEMIA Public Security",
+      "url": "https://ma.linkedin.com/jobs/view/internship-software-developer-with-angular-m-f-at-idemia-public-security-4499281702",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/internship-software-developer-with-angular-m-f-at-idemia-public-security-4499281702",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "Angular"
+      ],
+      "first_seen": "2026-12-07T18:23:39.778573+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T18:23:39.778573+00:00"
     }
   },
-  "last_updated": "2026-12-07T15:16:15.980037+00:00",
+  "last_updated": "2026-12-07T18:23:39.778573+00:00",
   "total_applied": 183,
   "total_simulated": 4
 }
