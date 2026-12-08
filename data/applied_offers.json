@@ -10645,9 +10645,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-08T15:17:26.681165+00:00"
+    },
+    "4a9b8b1568b0173d": {
+      "title": "Application Software Engineer 1",
+      "company": "Oracle",
+      "url": "https://ma.linkedin.com/jobs/view/application-software-engineer-1-at-oracle-4496494533",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/application-software-engineer-1-at-oracle-4496494533",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-08T21:15:17.290239+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-08T21:15:17.290239+00:00"
     }
   },
-  "last_updated": "2026-12-08T15:17:26.681165+00:00",
+  "last_updated": "2026-12-08T21:15:17.290239+00:00",
   "total_applied": 185,
   "total_simulated": 4
 }
