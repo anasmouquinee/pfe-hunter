@@ -10623,9 +10623,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-08T12:18:29.267870+00:00"
+    },
+    "8850dc3962413fea": {
+      "title": "DS - DevOps junior",
+      "company": "Orange Business",
+      "url": "https://ma.linkedin.com/jobs/view/ds-devops-junior-at-orange-business-4478857759",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement.maroc@sofrecom.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ds-devops-junior-at-orange-business-4478857759",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "DevOps"
+      ],
+      "first_seen": "2026-12-08T15:17:26.681165+00:00",
+      "applied": true,
+      "applied_at": "2026-12-08T15:17:26.681165+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-08T15:17:26.681165+00:00"
     }
   },
-  "last_updated": "2026-12-08T12:18:29.267870+00:00",
-  "total_applied": 184,
+  "last_updated": "2026-12-08T15:17:26.681165+00:00",
+  "total_applied": 185,
   "total_simulated": 4
 }
