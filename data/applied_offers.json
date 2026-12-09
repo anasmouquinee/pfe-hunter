@@ -10767,9 +10767,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-09T12:21:11.754572+00:00"
+    },
+    "0418364ef244c90e": {
+      "title": "Junior Software Engineer (.net)",
+      "company": "Forterro",
+      "url": "https://ma.linkedin.com/jobs/view/junior-software-engineer-net-at-forterro-4500413617",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/junior-software-engineer-net-at-forterro-4500413617",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-09T18:20:54.243050+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-09T18:20:54.243050+00:00"
     }
   },
-  "last_updated": "2026-12-09T12:21:11.754572+00:00",
+  "last_updated": "2026-12-09T18:20:54.243050+00:00",
   "total_applied": 188,
   "total_simulated": 4
 }
