@@ -10855,9 +10855,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-10T00:30:36.698487+00:00"
+    },
+    "a18438dea0771cfe": {
+      "title": "Offre de stage",
+      "company": "GSM AL MAGHRIB",
+      "url": "https://www.rekrute.com/offre-emploi-offre-de-stage-recrutement-gsm-al-maghrib-casablanca-189503.html",
+      "source": "rekrute",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-10T18:17:38.677999+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T18:17:38.677999+00:00"
     }
   },
-  "last_updated": "2026-12-10T00:30:36.698487+00:00",
+  "last_updated": "2026-12-10T18:17:38.677999+00:00",
   "total_applied": 190,
   "total_simulated": 4
 }
