@@ -10919,9 +10919,76 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-10T21:15:40.883770+00:00"
+    },
+    "0970cbcf5defb54c": {
+      "title": "Ingénieur DevOps Cloud",
+      "company": "Vision Business Consulting",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-devops-cloud-at-vision-business-consulting-4501329860",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-devops-cloud-at-vision-business-consulting-4501329860",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "DevOps",
+        "Cloud"
+      ],
+      "first_seen": "2026-12-11T12:20:30.660778+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-11T12:20:30.660778+00:00"
+    },
+    "034a193bbad91e33": {
+      "title": "Scientific Consultant Intern - Spanish Speaker",
+      "company": "Leyton",
+      "url": "https://ma.linkedin.com/jobs/view/scientific-consultant-intern-spanish-speaker-at-leyton-4500677577",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement-maroc@leyton.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/scientific-consultant-intern-spanish-speaker-at-leyton-4500677577",
+      "hr_name": "Jouhaina MIMMI SEBTI",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/jouhaina-mimmi",
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "Cloud"
+      ],
+      "first_seen": "2026-12-11T12:20:40.522592+00:00",
+      "applied": true,
+      "applied_at": "2026-12-11T12:20:40.522592+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-11T12:20:40.522592+00:00"
+    },
+    "94da76bd22e181ed": {
+      "title": "Stagiaire Tax (Intern) – VVN Morocco – France",
+      "company": "Vialto",
+      "url": "https://ma.linkedin.com/jobs/view/stagiaire-tax-intern-%E2%80%93-vvn-morocco-%E2%80%93-france-at-vialto-4498172298",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stagiaire-tax-intern-%E2%80%93-vvn-morocco-%E2%80%93-france-at-vialto-4498172298",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-11T12:20:43.336288+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-11T12:20:43.336288+00:00"
     }
   },
-  "last_updated": "2026-12-10T21:15:40.883770+00:00",
-  "total_applied": 190,
+  "last_updated": "2026-12-11T12:20:43.336288+00:00",
+  "total_applied": 191,
   "total_simulated": 4
 }
