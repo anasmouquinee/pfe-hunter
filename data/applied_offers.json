@@ -10986,9 +10986,51 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-11T12:20:43.336288+00:00"
+    },
+    "180ccf73dfd036a3": {
+      "title": "Intern / Apprentice / Trainee, Data and AI",
+      "company": "Schneider Electric",
+      "url": "https://ma.linkedin.com/jobs/view/intern-apprentice-trainee-data-and-ai-at-schneider-electric-4500181691",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/intern-apprentice-trainee-data-and-ai-at-schneider-electric-4500181691",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-11T18:18:24.300093+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-11T18:18:24.300093+00:00"
+    },
+    "85e327bf8955838f": {
+      "title": "Stagiaire PFE 2027",
+      "company": "Renault Group",
+      "url": "https://ma.linkedin.com/jobs/view/stagiaire-pfe-2027-at-renault-group-4501342676",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stagiaire-pfe-2027-at-renault-group-4501342676",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-11T18:18:28.137777+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-11T18:18:28.137777+00:00"
     }
   },
-  "last_updated": "2026-12-11T12:20:43.336288+00:00",
+  "last_updated": "2026-12-11T18:18:28.137777+00:00",
   "total_applied": 191,
   "total_simulated": 4
 }
