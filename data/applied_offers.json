@@ -11070,9 +11070,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-12T06:21:31.136938+00:00"
+    },
+    "f16b354ec15927f9": {
+      "title": "Stagiaire Relation Client – (Pré-embauche)",
+      "company": "CASHPLUS",
+      "url": "https://ma.linkedin.com/jobs/view/stagiaire-relation-client-%E2%80%93-pr%C3%A9-embauche-at-cashplus-4499611789",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stagiaire-relation-client-%E2%80%93-pr%C3%A9-embauche-at-cashplus-4499611789",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-12T12:19:05.772054+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-12T12:19:05.772054+00:00"
     }
   },
-  "last_updated": "2026-12-12T06:21:31.136938+00:00",
+  "last_updated": "2026-12-12T12:19:05.772054+00:00",
   "total_applied": 192,
   "total_simulated": 4
 }
