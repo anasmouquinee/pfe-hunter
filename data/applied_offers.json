@@ -11048,9 +11048,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-12T00:32:01.802815+00:00"
+    },
+    "b61a46e0b4d86231": {
+      "title": "Sécurisation et automatisation des infrastructures IT Windows/Linux, bases de données et solutions",
+      "company": "Inetum Maroc",
+      "url": "https://ma.talent.com/view?id=643277507513685882",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "SQL"
+      ],
+      "first_seen": "2026-12-12T06:21:31.136938+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-12T06:21:31.136938+00:00"
     }
   },
-  "last_updated": "2026-12-12T00:32:01.802815+00:00",
+  "last_updated": "2026-12-12T06:21:31.136938+00:00",
   "total_applied": 192,
   "total_simulated": 4
 }
