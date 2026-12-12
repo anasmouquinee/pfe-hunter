@@ -11028,9 +11028,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-11T18:18:28.137777+00:00"
+    },
+    "ff1100cff0c5228d": {
+      "title": "Stage PFE Trader Compte Propre Junior H/F",
+      "company": "BMCE Capital",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-trader-compte-propre-junior-h-f-at-bmce-capital-4501086358",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@bankofafrica.ma",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-trader-compte-propre-junior-h-f-at-bmce-capital-4501086358",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-12T00:32:01.802815+00:00",
+      "applied": true,
+      "applied_at": "2026-12-12T00:32:01.802815+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-12T00:32:01.802815+00:00"
     }
   },
-  "last_updated": "2026-12-11T18:18:28.137777+00:00",
-  "total_applied": 191,
+  "last_updated": "2026-12-12T00:32:01.802815+00:00",
+  "total_applied": 192,
   "total_simulated": 4
 }
