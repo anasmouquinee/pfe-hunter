@@ -11136,9 +11136,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-12T21:14:01.163642+00:00"
+    },
+    "3a900a6d1b352027": {
+      "title": "STAGE COMPTABILITE",
+      "company": "Entreprise Partenaire (MarocAnnonces)",
+      "url": "https://www.marocannonces.com/categorie/309/Offres-emploi/annonce/10507659/STAGE-COMPTABILITE.html",
+      "source": "marocannonces",
+      "contact_email": "info.comptafid@gmail.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-13T12:19:21.695215+00:00",
+      "applied": true,
+      "applied_at": "2026-12-13T12:19:21.695215+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-13T12:19:21.695215+00:00"
     }
   },
-  "last_updated": "2026-12-12T21:14:01.163642+00:00",
-  "total_applied": 193,
+  "last_updated": "2026-12-13T12:19:21.695215+00:00",
+  "total_applied": 194,
   "total_simulated": 4
 }
