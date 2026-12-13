@@ -11156,9 +11156,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-13T12:19:21.695215+00:00"
+    },
+    "eecbe8633381a3ce": {
+      "title": "STAGE PFE - Développement d'outils et automatisation (H/F)",
+      "company": "Banque Centrale Populaire - BCP",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-d%C3%A9veloppement-d-outils-et-automatisation-h-f-at-banque-centrale-populaire-bcp-4500678641",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@cpm.ma",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-d%C3%A9veloppement-d-outils-et-automatisation-h-f-at-banque-centrale-populaire-bcp-4500678641",
+      "hr_name": "zineb benhima",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/zineb-benhima-32a1a061",
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "Python"
+      ],
+      "first_seen": "2026-12-13T21:15:32.146215+00:00",
+      "applied": true,
+      "applied_at": "2026-12-13T21:15:32.146215+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-13T21:15:32.146215+00:00"
     }
   },
-  "last_updated": "2026-12-13T12:19:21.695215+00:00",
-  "total_applied": 194,
+  "last_updated": "2026-12-13T21:15:32.146215+00:00",
+  "total_applied": 195,
   "total_simulated": 4
 }
