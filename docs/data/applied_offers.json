@@ -11260,9 +11260,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-14T15:17:12.871429+00:00"
+    },
+    "4498dcada559085d": {
+      "title": "Internship Program - Morocco - 2027",
+      "company": "Glovo",
+      "url": "https://ma.linkedin.com/jobs/view/internship-program-morocco-2027-at-glovo-4500116994",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/internship-program-morocco-2027-at-glovo-4500116994",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "SQL"
+      ],
+      "first_seen": "2026-12-14T21:16:01.476295+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-14T21:16:01.476295+00:00"
     }
   },
-  "last_updated": "2026-12-14T15:17:12.871429+00:00",
+  "last_updated": "2026-12-14T21:16:01.476295+00:00",
   "total_applied": 195,
   "total_simulated": 4
 }
