@@ -11178,9 +11178,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-13T21:15:32.146215+00:00"
+    },
+    "57d431594c3b2877": {
+      "title": "DEVELOPPEUR MOBILE",
+      "company": "RED TIC",
+      "url": "https://ma.linkedin.com/jobs/view/developpeur-mobile-at-red-tic-4499865336",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/developpeur-mobile-at-red-tic-4499865336",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-14T00:35:29.787210+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-14T00:35:29.787210+00:00"
     }
   },
-  "last_updated": "2026-12-13T21:15:32.146215+00:00",
+  "last_updated": "2026-12-14T00:35:29.787210+00:00",
   "total_applied": 195,
   "total_simulated": 4
 }
