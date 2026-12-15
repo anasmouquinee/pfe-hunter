@@ -11310,9 +11310,86 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-15T09:18:38.945658+00:00"
+    },
+    "2c04cba17c61b072": {
+      "title": "PFE Internship – Data & Artificial Intelligence",
+      "company": "Stellantis Middle East & Africa",
+      "url": "https://ma.linkedin.com/jobs/view/pfe-internship-%E2%80%93-data-artificial-intelligence-at-stellantis-middle-east-africa-4500704628",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/pfe-internship-%E2%80%93-data-artificial-intelligence-at-stellantis-middle-east-africa-4500704628",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 90,
+      "matched_skills": [
+        "AI",
+        "Machine Learning",
+        "Deep Learning",
+        "RAG",
+        "Data Science",
+        "Data Engineering",
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "NLP",
+        "SQL",
+        "Cloud"
+      ],
+      "first_seen": "2026-12-15T12:21:03.892454+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T12:21:03.892454+00:00"
+    },
+    "de42fb04f49b6b97": {
+      "title": "🔬 Stage R&D – Quantum Computing & Quantum Machine Learning",
+      "company": "FLOWS",
+      "url": "https://ma.linkedin.com/jobs/view/%F0%9F%94%AC-stage-r-d-%E2%80%93-quantum-computing-quantum-machine-learning-at-flows-4502641990",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/%F0%9F%94%AC-stage-r-d-%E2%80%93-quantum-computing-quantum-machine-learning-at-flows-4502641990",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "Machine Learning"
+      ],
+      "first_seen": "2026-12-15T12:21:08.867720+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T12:21:08.867720+00:00"
+    },
+    "5b72cc2853b78e3b": {
+      "title": "Stagiaire / Alternant Informatique",
+      "company": "COLAS DIGITAL SOLUTIONS",
+      "url": "https://ma.linkedin.com/jobs/view/stagiaire-alternant-informatique-at-colas-digital-solutions-4500705637",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stagiaire-alternant-informatique-at-colas-digital-solutions-4500705637",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "SQL"
+      ],
+      "first_seen": "2026-12-15T12:21:12.096956+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T12:21:12.096956+00:00"
     }
   },
-  "last_updated": "2026-12-15T09:18:38.945658+00:00",
+  "last_updated": "2026-12-15T12:21:12.096956+00:00",
   "total_applied": 195,
   "total_simulated": 4
 }
