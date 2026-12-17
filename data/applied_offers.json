@@ -11473,9 +11473,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-16T21:22:51.581722+00:00"
+    },
+    "8dffa7c7ed4ce603": {
+      "title": "NEW ERA Études & Consulting recrute des stagiaires PFE à Tanger dans six domaines, du QHSE à l’IA",
+      "company": "Entreprise Maroc",
+      "url": "https://joblia.ma/offres-emploi/new-era-etudes-consulting-recrute-des-stagiaires-pfe-a-tanger-dans-six-domaines-du-qhse-a-lia",
+      "source": "joblia",
+      "contact_email": "Direction@newera.ma",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 76,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA"
+      ],
+      "first_seen": "2026-12-17T00:31:59.411851+00:00",
+      "applied": true,
+      "applied_at": "2026-12-17T00:31:59.411851+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-17T00:31:59.411851+00:00"
     }
   },
-  "last_updated": "2026-12-16T21:22:51.581722+00:00",
-  "total_applied": 195,
+  "last_updated": "2026-12-17T00:31:59.411851+00:00",
+  "total_applied": 196,
   "total_simulated": 4
 }
