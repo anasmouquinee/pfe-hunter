@@ -11617,9 +11617,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-17T18:14:54.268981+00:00"
+    },
+    "f8e7f4fbae1986d4": {
+      "title": "Stagiaire PFE - Conformité et Sécurité Financière (LBC-FT)",
+      "company": "CASHPLUS",
+      "url": "https://ma.linkedin.com/jobs/view/stagiaire-pfe-conformit%C3%A9-et-s%C3%A9curit%C3%A9-financi%C3%A8re-lbc-ft-at-cashplus-4502061350",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stagiaire-pfe-conformit%C3%A9-et-s%C3%A9curit%C3%A9-financi%C3%A8re-lbc-ft-at-cashplus-4502061350",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-18T09:13:05.267557+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T09:13:05.267557+00:00"
     }
   },
-  "last_updated": "2026-12-17T18:14:54.268981+00:00",
+  "last_updated": "2026-12-18T09:13:05.267557+00:00",
   "total_applied": 200,
   "total_simulated": 4
 }
