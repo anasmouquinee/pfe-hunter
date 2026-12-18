@@ -11683,9 +11683,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-18T18:23:25.261389+00:00"
+    },
+    "1b77ca59cb8be8aa": {
+      "title": "STAGE PFE - CONCEPTION D'UNE PLATEFORME ET D'UNE MAQUETTE DE REPORTING (H/F)",
+      "company": "Banque Centrale Populaire - BCP",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-conception-d-une-plateforme-et-d-une-maquette-de-reporting-h-f-at-banque-centrale-populaire-bcp-4503056707",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@cpm.ma",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-conception-d-une-plateforme-et-d-une-maquette-de-reporting-h-f-at-banque-centrale-populaire-bcp-4503056707",
+      "hr_name": "zineb benhima",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/zineb-benhima-32a1a061",
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-18T21:13:51.270127+00:00",
+      "applied": true,
+      "applied_at": "2026-12-18T21:13:51.270127+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T21:13:51.270127+00:00"
     }
   },
-  "last_updated": "2026-12-18T18:23:25.261389+00:00",
-  "total_applied": 200,
+  "last_updated": "2026-12-18T21:13:51.270127+00:00",
+  "total_applied": 201,
   "total_simulated": 4
 }
