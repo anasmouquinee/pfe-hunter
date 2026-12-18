@@ -11637,9 +11637,55 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-18T09:13:05.267557+00:00"
+    },
+    "242fdf96084d4bd1": {
+      "title": "IT Data & AI Intern - PFE",
+      "company": "Stellantis Middle East & Africa",
+      "url": "https://ma.linkedin.com/jobs/view/it-data-ai-intern-pfe-at-stellantis-middle-east-africa-4502542754",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/it-data-ai-intern-pfe-at-stellantis-middle-east-africa-4502542754",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "AI",
+        "Data Science"
+      ],
+      "first_seen": "2026-12-18T18:23:21.759811+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T18:23:21.759811+00:00"
+    },
+    "83cab1cd38ff9ebc": {
+      "title": "StagiairePFE - Architecture IT/OT, Cybersécurité et Transformation Digitale (H/F)",
+      "company": "SUEZ",
+      "url": "https://ma.linkedin.com/jobs/view/stagiairepfe-architecture-it-ot-cybers%C3%A9curit%C3%A9-et-transformation-digitale-h-f-at-suez-4502965209",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stagiairepfe-architecture-it-ot-cybers%C3%A9curit%C3%A9-et-transformation-digitale-h-f-at-suez-4502965209",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "Cloud"
+      ],
+      "first_seen": "2026-12-18T18:23:25.261389+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-18T18:23:25.261389+00:00"
     }
   },
-  "last_updated": "2026-12-18T09:13:05.267557+00:00",
+  "last_updated": "2026-12-18T18:23:25.261389+00:00",
   "total_applied": 200,
   "total_simulated": 4
 }
