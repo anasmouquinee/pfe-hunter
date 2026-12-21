@@ -11827,9 +11827,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-21T18:24:31.618328+00:00"
+    },
+    "eed330aaefe41a1d": {
+      "title": "Stage pré-embauche non rémunéré — Tests d’applications web et mobiles / Expérience utilisateur (H/F)",
+      "company": "Agilteem",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pr%C3%A9-embauche-non-r%C3%A9mun%C3%A9r%C3%A9-%E2%80%94-tests-d%E2%80%99applications-web-et-mobiles-exp%C3%A9rience-utilisateur-h-f-at-agilteem-4504886218",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pr%C3%A9-embauche-non-r%C3%A9mun%C3%A9r%C3%A9-%E2%80%94-tests-d%E2%80%99applications-web-et-mobiles-exp%C3%A9rience-utilisateur-h-f-at-agilteem-4504886218",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 60,
+      "matched_skills": [],
+      "first_seen": "2026-12-21T21:22:06.234331+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-21T21:22:06.234331+00:00"
     }
   },
-  "last_updated": "2026-12-21T18:24:31.618328+00:00",
+  "last_updated": "2026-12-21T21:22:06.234331+00:00",
   "total_applied": 201,
   "total_simulated": 4
 }
