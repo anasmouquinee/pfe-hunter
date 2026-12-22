@@ -11892,9 +11892,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-22T00:27:39.834861+00:00"
+    },
+    "e9fb1e8ec64e942e": {
+      "title": "Stagiaires PFE – Software Engineer",
+      "company": "CASHPLUS",
+      "url": "https://ma.linkedin.com/jobs/view/stagiaires-pfe-%E2%80%93-software-engineer-at-cashplus-4504404714",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stagiaires-pfe-%E2%80%93-software-engineer-at-cashplus-4504404714",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-22T06:17:39.065545+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-22T06:17:39.065545+00:00"
     }
   },
-  "last_updated": "2026-12-22T00:27:39.834861+00:00",
+  "last_updated": "2026-12-22T06:17:39.065545+00:00",
   "total_applied": 202,
   "total_simulated": 4
 }
