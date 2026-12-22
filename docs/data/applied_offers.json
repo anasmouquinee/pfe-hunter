@@ -11912,9 +11912,33 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-22T06:17:39.065545+00:00"
+    },
+    "dda8639aeeca9479": {
+      "title": "Stagiaire PFE / Eleve ING.  computer science, data science, information systems ( ref 16155 )",
+      "company": "STMicroelectronics",
+      "url": "https://ma.linkedin.com/jobs/view/stagiaire-pfe-eleve-ing-computer-science-data-science-information-systems-ref-16155-at-stmicroelectronics-4505188708",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stagiaire-pfe-eleve-ing-computer-science-data-science-information-systems-ref-16155-at-stmicroelectronics-4505188708",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 74,
+      "matched_skills": [
+        "AI",
+        "Data Science",
+        "SQL"
+      ],
+      "first_seen": "2026-12-22T15:22:10.633990+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-22T15:22:10.633990+00:00"
     }
   },
-  "last_updated": "2026-12-22T06:17:39.065545+00:00",
+  "last_updated": "2026-12-22T15:22:10.633990+00:00",
   "total_applied": 202,
   "total_simulated": 4
 }
