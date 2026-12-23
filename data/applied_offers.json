@@ -11996,9 +11996,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-22T21:15:23.389722+00:00"
+    },
+    "9a7954f97ac0ebb6": {
+      "title": "PFE Internship Opportunity – Robotics & Embedded Artificial Intelligence",
+      "company": "HESTIM",
+      "url": "https://ma.linkedin.com/jobs/view/pfe-internship-opportunity-%E2%80%93-robotics-embedded-artificial-intelligence-at-hestim-4505177935",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/pfe-internship-opportunity-%E2%80%93-robotics-embedded-artificial-intelligence-at-hestim-4505177935",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "Python",
+        "Cloud"
+      ],
+      "first_seen": "2026-12-23T00:26:39.299203+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-23T00:26:39.299203+00:00"
     }
   },
-  "last_updated": "2026-12-22T21:15:23.389722+00:00",
+  "last_updated": "2026-12-23T00:26:39.299203+00:00",
   "total_applied": 203,
   "total_simulated": 4
 }
