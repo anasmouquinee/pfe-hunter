@@ -12019,9 +12019,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-23T00:26:39.299203+00:00"
+    },
+    "7259e65464ec1944": {
+      "title": "Stage PFE – Chargé(e) de Recrutement IT",
+      "company": "act digital EMEA - Alter Solutions",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-%E2%80%93-charg%C3%A9-e-de-recrutement-it-at-act-digital-emea-alter-solutions-4503523692",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-%E2%80%93-charg%C3%A9-e-de-recrutement-it-at-act-digital-emea-alter-solutions-4503523692",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "IA",
+        "Cloud"
+      ],
+      "first_seen": "2026-12-23T21:13:24.800323+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-23T21:13:24.800323+00:00"
     }
   },
-  "last_updated": "2026-12-23T00:26:39.299203+00:00",
+  "last_updated": "2026-12-23T21:13:24.800323+00:00",
   "total_applied": 203,
   "total_simulated": 4
 }
