@@ -12042,9 +12042,54 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-23T21:13:24.800323+00:00"
+    },
+    "f160defcb9aefe33": {
+      "title": "Phi Partners recrute à Casablanca des quant developers, des quant analysts et un consultant Sophis, jeunes diplômés inclus",
+      "company": "Phi Partners",
+      "url": "https://joblia.ma/offres-emploi/phi-partners-recrute-a-casablanca-des-quant-developers-des-quant-analysts-et-un-consultant-sophis-jeunes-diplomes-inclus",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 76,
+      "matched_skills": [
+        "Python",
+        "Java"
+      ],
+      "first_seen": "2026-12-24T03:17:31.963970+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-24T03:17:31.963970+00:00"
+    },
+    "6517c2796648f57d": {
+      "title": "Business Analyst ERP & IA – Stage pré-embauche",
+      "company": "Karizma Group",
+      "url": "https://ma.linkedin.com/jobs/view/business-analyst-erp-ia-%E2%80%93-stage-pr%C3%A9-embauche-at-karizma-consulting-group-4503880042",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/business-analyst-erp-ia-%E2%80%93-stage-pr%C3%A9-embauche-at-karizma-consulting-group-4503880042",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "IA"
+      ],
+      "first_seen": "2026-12-24T03:17:37.179619+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-24T03:17:37.179619+00:00"
     }
   },
-  "last_updated": "2026-12-23T21:13:24.800323+00:00",
+  "last_updated": "2026-12-24T03:17:37.179619+00:00",
   "total_applied": 203,
   "total_simulated": 4
 }
