@@ -12161,9 +12161,38 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-25T00:26:42.314039+00:00"
+    },
+    "204aba05b85fa72d": {
+      "title": "ValueIT propose des stages PFE en Data et en développement IA à Casablanca, en mode hybride, pour étudiants en dernière année Bac+5",
+      "company": "Entreprise Maroc",
+      "url": "https://joblia.ma/offres-emploi/valueit-propose-des-stages-pfe-en-data-et-en-developpement-ia-a-casablanca-en-mode-hybride-pour-etudiants-en-derniere-annee-bac5",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": "https://www.linkedin.com/posts/mariam-el-yamami-a65b9a137_casablanca-valueit-pfe-share-7542184697557155840-3XP9",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 100,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA",
+        "Machine Learning",
+        "LLM",
+        "RAG",
+        "Data Engineering",
+        "Python",
+        "SQL"
+      ],
+      "first_seen": "2026-12-25T21:14:04.962072+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-25T21:14:04.962072+00:00"
     }
   },
-  "last_updated": "2026-12-25T00:26:42.314039+00:00",
+  "last_updated": "2026-12-25T21:14:04.962072+00:00",
   "total_applied": 203,
   "total_simulated": 4
 }
