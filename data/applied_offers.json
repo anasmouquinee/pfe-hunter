@@ -12136,9 +12136,34 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-24T21:13:37.961911+00:00"
+    },
+    "e1f21a777abaaa51": {
+      "title": "STMicroelectronics propose un stage PFE Power BI et data à Bouskoura pour suivre les qualifications PCN et seconde source",
+      "company": "Entreprise Maroc",
+      "url": "https://joblia.ma/offres-emploi/stmicroelectronics-propose-un-stage-pfe-power-bi-et-data-a-bouskoura-pour-suivre-les-qualifications-pcn-et-seconde-source",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": "https://www.linkedin.com/jobs/view/4505188708",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 92,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA",
+        "Data Science",
+        "SQL"
+      ],
+      "first_seen": "2026-12-25T00:26:42.314039+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-25T00:26:42.314039+00:00"
     }
   },
-  "last_updated": "2026-12-24T21:13:37.961911+00:00",
+  "last_updated": "2026-12-25T00:26:42.314039+00:00",
   "total_applied": 203,
   "total_simulated": 4
 }
