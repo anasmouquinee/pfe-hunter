@@ -12190,9 +12190,33 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-25T21:14:04.962072+00:00"
+    },
+    "a6583f2aee944119": {
+      "title": "Offre de Stage PFE  – Génie Civil-",
+      "company": "HESTIM",
+      "url": "https://ma.linkedin.com/jobs/view/offre-de-stage-pfe-%E2%80%93-g%C3%A9nie-civil-at-hestim-4506386588",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/offre-de-stage-pfe-%E2%80%93-g%C3%A9nie-civil-at-hestim-4506386588",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 74,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "Machine Learning",
+        "Python"
+      ],
+      "first_seen": "2026-12-26T12:19:59.852633+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-26T12:19:59.852633+00:00"
     }
   },
-  "last_updated": "2026-12-25T21:14:04.962072+00:00",
+  "last_updated": "2026-12-26T12:19:59.852633+00:00",
   "total_applied": 203,
   "total_simulated": 4
 }
