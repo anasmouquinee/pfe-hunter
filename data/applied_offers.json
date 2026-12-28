@@ -12214,9 +12214,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-26T12:19:59.852633+00:00"
+    },
+    "bf9b9c74e72526c4": {
+      "title": "Data Analytics and AI Engineer Intern",
+      "company": "Ericsson",
+      "url": "https://ma.linkedin.com/jobs/view/data-analytics-and-ai-engineer-intern-at-ericsson-4505593732",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/data-analytics-and-ai-engineer-intern-at-ericsson-4505593732",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-28T18:17:10.275655+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-28T18:17:10.275655+00:00"
     }
   },
-  "last_updated": "2026-12-26T12:19:59.852633+00:00",
+  "last_updated": "2026-12-28T18:17:10.275655+00:00",
   "total_applied": 203,
   "total_simulated": 4
 }
