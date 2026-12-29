@@ -12258,9 +12258,29 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-29T00:30:27.986682+00:00"
+    },
+    "52d2840a0b154856": {
+      "title": "Stagiaire UAT - Recette",
+      "company": "ALTEN Maroc",
+      "url": "https://www.rekrute.com/offre-emploi-stagiaire-uat---recette-recrutement-alten-maroc-fes-190086.html",
+      "source": "rekrute",
+      "contact_email": "recrutement.maroc@alten.com",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-29T18:15:29.807429+00:00",
+      "applied": true,
+      "applied_at": "2026-12-29T18:15:29.807429+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-29T18:15:29.807429+00:00"
     }
   },
-  "last_updated": "2026-12-29T00:30:27.986682+00:00",
-  "total_applied": 203,
+  "last_updated": "2026-12-29T18:15:29.807429+00:00",
+  "total_applied": 204,
   "total_simulated": 4
 }
