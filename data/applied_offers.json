@@ -12278,9 +12278,56 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-29T18:15:29.807429+00:00"
+    },
+    "fc804fbebf150af6": {
+      "title": "Expleo recrute 8 profils juniors à Tanger : data Power BI, support SI, logistique, achats, qualité et test automobile",
+      "company": "Expleo",
+      "url": "https://joblia.ma/offres-emploi/expleo-recrute-8-profils-juniors-a-tanger-data-power-bi-support-si-logistique-achats-qualite-et-test-automobile",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 92,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA",
+        "Data Science",
+        "Python"
+      ],
+      "first_seen": "2026-12-29T21:16:42.300077+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-29T21:16:42.300077+00:00"
+    },
+    "2ca0b92f9e9f67a4": {
+      "title": "Centrale Danone recrute 24 stagiaires PFE 2027 au Maroc : finance, marketing, data, supply chain, qualité et maintenance",
+      "company": "Centrale Danone",
+      "url": "https://joblia.ma/offres-emploi/centrale-danone-recrute-24-stagiaires-pfe-2027-au-maroc-finance-marketing-data-supply-chain-qualite-et-maintenance",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 68,
+      "matched_skills": [
+        "IA"
+      ],
+      "first_seen": "2026-12-29T21:16:47.449614+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-29T21:16:47.449614+00:00"
     }
   },
-  "last_updated": "2026-12-29T18:15:29.807429+00:00",
+  "last_updated": "2026-12-29T21:16:47.449614+00:00",
   "total_applied": 204,
   "total_simulated": 4
 }
