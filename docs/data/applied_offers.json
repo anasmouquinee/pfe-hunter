@@ -12236,9 +12236,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-28T18:17:10.275655+00:00"
+    },
+    "6e4239680c5a6f2e": {
+      "title": "AI Engineering Internship",
+      "company": "IBM",
+      "url": "https://ma.linkedin.com/jobs/view/ai-engineering-internship-at-ibm-4505034839",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ai-engineering-internship-at-ibm-4505034839",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-29T00:30:27.986682+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-29T00:30:27.986682+00:00"
     }
   },
-  "last_updated": "2026-12-28T18:17:10.275655+00:00",
+  "last_updated": "2026-12-29T00:30:27.986682+00:00",
   "total_applied": 203,
   "total_simulated": 4
 }
