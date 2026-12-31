@@ -12509,9 +12509,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-30T18:23:30.757719+00:00"
+    },
+    "d34d52661a6f7860": {
+      "title": "Aliantec recrute des stagiaires PFE à Casablanca en IA, électronique, énergie et schématique électrique dès février 2027",
+      "company": "Aliantec",
+      "url": "https://joblia.ma/offres-emploi/aliantec-recrute-des-stagiaires-pfe-a-casablanca-en-ia-electronique-energie-et-schematique-electrique-des-fevrier-2027",
+      "source": "joblia",
+      "contact_email": "amina.ouguoujil@aliantec.co",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 76,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA"
+      ],
+      "first_seen": "2026-12-31T18:13:22.256885+00:00",
+      "applied": true,
+      "applied_at": "2026-12-31T18:13:22.256885+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-31T18:13:22.256885+00:00"
     }
   },
-  "last_updated": "2026-12-30T18:23:30.757719+00:00",
-  "total_applied": 207,
+  "last_updated": "2026-12-31T18:13:22.256885+00:00",
+  "total_applied": 208,
   "total_simulated": 4
 }
